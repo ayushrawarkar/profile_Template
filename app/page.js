@@ -30,7 +30,7 @@ import { Github, Linkedin, Mail, Twitter } from "lucide-react"
 
 // Mock data for demonstration
 const mockData = {
-  name: "Dr. Sarah Chen",
+  name: "Dr. Sakshi ",
   title: "Professor of Computer Science & AI Research Director",
   bio: "Leading researcher in machine learning and artificial intelligence with focus on ethical AI systems and neural network optimization. Published over 100 papers in top-tier conferences.",
   sections: {
@@ -492,7 +492,7 @@ export default function TemplateAcademic({ data = mockData }) {
         <div className="container mx-auto px-6 lg:px-20 flex flex-col lg:flex-row items-center gap-10">
           <div className="relative w-48 h-48 lg:w-64 lg:h-64 rounded-full overflow-hidden shadow-2xl border-4 border-white/50">
             <Image
-              src="/profile2.jpg"
+              src="/images/profile.jpeg"
               alt={data.name}
               fill
               className="object-cover"
